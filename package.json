@@ -1,0 +1,22 @@
+{
+  "name": "selection-path-to-terminal",
+  "displayName": "Selection Path to Terminal",
+  "description": "Sends the active editor selection's file path and line range to the active terminal.",
+  "version": "0.0.1",
+  "publisher": "tiago-amaro-local",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "selectionPathToTerminal.send",
+        "title": "Send Selection Path and Range to Terminal"
+      }
+    ]
+  }
+}
